@@ -1,0 +1,17 @@
+/* element /type selector*/
+h1{
+    font-size: 190px;
+    color: transparent;
+    font-family:'Times New Roman', Times, serif;  /*if monospace are not working*/
+    font-weight: bolder;    /*(light 200 ,normal 400,bold 600,bolder 900)*/
+    text-shadow: 10px 10px 10px black , 10px 10px 4px gray;        /* (1st for left to right and negative for right to left) (2nd for top to bottom and negative for bottom to top)(3rd for blur)(4 for colour shadow)( next for is same added shadow in double)*/
+    text-decoration: underline solid 10px black;
+    
+    /* background-color: yellowgreen; */
+   
+    background: linear-gradient(90deg,pink,red);
+    background-clip: text;
+    
+}
+
+ 
